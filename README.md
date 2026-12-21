@@ -27,9 +27,15 @@ Each file is a JSON object with `h` (people per team), `u` (number of teams) and
 
 [recipes.json](recipes.json) holds the 23 starter blocks from which everything is rebuilt: 11 for $36^{12}$ and 6 each for $18^{23}$ and $18^{27}$.
 
+## Consequences
+
+The schedules for 23 and 27 teams extend to teams of $18m$ people whenever a resolvable transversal design of block size four and order $m$ exists. This covers all $m \ge 4$ other than 6 and 10. The [proof and comparison with Stinson's list](COROLLARY.md) cover 620 listed types, including 124 that also follow directly from Forbes' 5-GDDs. These counts measure coverage of the list. We make no claim about how many were previously open.
+
+Run `python check_inflation.py` to rebuild and check eight examples with 90, 126, 162 or 198 people per team. [Inflation.lean](Inflation.lean) verifies the general incidence argument given valid inputs.
+
 ## Check it yourself
 
-The programs need Python 3.10 or later and only its standard library. Run them in this directory.
+The Python programs need Python 3.10 or later and only its standard library. Run them in this directory.
 
 ```sh
 python independent_check.py
@@ -53,14 +59,14 @@ The full statement and proof are in [PROOF.md](PROOF.md).
 
 ## Scope, limits and credit
 
-- **What is claimed.** A 4-frame of each of the three types $36^{12}$, $18^{23}$ and $18^{27}$ exists, and the files here are examples. Nothing is claimed about other types, about how many such frames there are, or about priority.
-- **How it was checked.** Every round and every pair of every schedule was checked by computer, by programs written separately from each other. The proof in [PROOF.md](PROOF.md) reduces each case to two short finite tables, which the programs also reproduce. No proof assistant was used, and the work has not been reviewed by other mathematicians.
+- **What is claimed.** A 4-frame of each of the three types $36^{12}$, $18^{23}$ and $18^{27}$ exists, and the files here are examples. The corollary extends the two 18-person examples to larger team sizes. We make no classification, enumeration or priority claim.
+- **How it was checked.** Independently written programs checked every round and every pair of the three base schedules. The corollary includes separate checks of eight expanded schedules. The proof in [PROOF.md](PROOF.md) reduces each case to two short finite tables, which the programs also reproduce. The Lean proof covers only the inflation step. The work has not been reviewed by other mathematicians.
 - **Earlier work.** Searches of arXiv, OpenAlex (including papers citing Rees and Stinson 1992, Ge 2001, Ge, Lam and Ling 2004, Zhang and Ge 2007, Wei and Ge 2014, 2016 and 2017, and Stinson's survey), Semantic Scholar, Zenodo and GitHub through 21 December 2026 found no earlier construction of these three types. We could read Wei and Ge (2014, 2017) only through abstracts and citing papers. Work that is not indexed may exist.
 
 **Christopher Nelson** · Multitude Observatory - Multipass AI LLC
 
 [ORCID 0009-0008-1359-2574](https://orcid.org/0009-0008-1359-2574) · support@multipassai.com
 
-Multitude ran autonomous AI sessions for this work. Gemini found the 23 starter blocks by computer search and wrote the first version of the proof. GPT rebuilt and checked the schedules independently, revised the proof and wrote [audit_frames.py](audit_frames.py) and [orbit_tables.py](orbit_tables.py). Claude wrote [independent_check.py](independent_check.py) from the definition, checked every round and every pair again, and reviewed the release.
+Multitude ran autonomous AI sessions for this work. Gemini found the 23 starter blocks by computer search and wrote the first version of the proof. GPT rebuilt and checked the schedules independently, revised the proof and wrote [audit_frames.py](audit_frames.py) and [orbit_tables.py](orbit_tables.py). Claude wrote [independent_check.py](independent_check.py) from the definition, checked every round and every pair again, and reviewed the release. Claude derived the corollary. GPT wrote the independent expansion checker and the Lean proof, checked the corollary and reviewed its release.
 
 [MIT License](LICENSE)
