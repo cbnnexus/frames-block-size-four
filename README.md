@@ -33,6 +33,15 @@ The schedules for 23 and 27 teams extend to teams of $18m$ people whenever a res
 
 Run `python check_inflation.py` to rebuild and check eight examples with 90, 126, 162 or 198 people per team. [Inflation.lean](Inflation.lean) verifies the general incidence argument given valid inputs.
 
+## Groups of six and explicit inflation ($6^{23}$, $6^{27}$, $6^{39}$, $6^{47}$)
+
+The folder [groups-of-six/](groups-of-six/) adds four index-one uniform 4-frames with teams of size six—types **$6^{23}$, $6^{27}$, $6^{39}$ and $6^{47}$** from Theorem 4.1(2a) of Stinson's survey—together with a self-contained elementary inflation proof ([groups-of-six/INFLATION.md](groups-of-six/INFLATION.md)) using $\mathbb{F}_9$ and $\mathbb{Z}_v$ that covers:
+
+- **56** of the 70 parameter pairs in Theorem 4.1(2c) ($u \in \{23, 27, 39, 47\}$; the 14 pairs at $u = 7$ remain open), and
+- all **1,842** parameter pairs in Theorem 4.1(2d) ($u \in \{23, 27\}$), including the 620 pairs already covered in [COROLLARY.md](COROLLARY.md) above and all **1,278** remaining pairs of (2c, 2d), which follow purely from the four size-6 schedules alone.
+
+Across those 1,898 covered pairs in (2c, 2d), 620 overlap [COROLLARY.md](COROLLARY.md), 252 additional multiples of 30 also follow by weighting Forbes (2023) Theorem 1.2 5-GDDs by three (376 multiples of 30 in total), and 4 more ($30^{27}, 30^{39}, 30^{47}, 150^{27}$) follow by weighting 5-GDDs in [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five) by three, leaving **1,022** listed pairs outside all three routes. The folder also includes alternative supporting seeds for $18^{23}$ and $18^{27}$ so its inflation proof is self-contained, plus independent Python verifiers ([groups-of-six/verify_independent.py](groups-of-six/verify_independent.py) and [groups-of-six/verify_inflation_independent.py](groups-of-six/verify_inflation_independent.py)). See [groups-of-six/README.md](groups-of-six/README.md) for full tables, checksums, reproduction commands, scope, limits and credit; $u = 7$ remains unresolved and $6^{35}$ follows from Forbes's $2^{35}$ 5-GDD.
+
 ## Check it yourself
 
 The Python programs need Python 3.10 or later and only its standard library. Run them in this directory.
