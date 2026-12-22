@@ -37,10 +37,19 @@ Run `python check_inflation.py` to rebuild and check eight examples with 90, 126
 
 The folder [groups-of-six/](groups-of-six/) adds four index-one uniform 4-frames with teams of size six—types **$6^{23}$, $6^{27}$, $6^{39}$ and $6^{47}$** from Theorem 4.1(2a) of Stinson's survey—together with a self-contained elementary inflation proof ([groups-of-six/INFLATION.md](groups-of-six/INFLATION.md)) using $\mathbb{F}_9$ and $\mathbb{Z}_v$ that covers:
 
-- **56** of the 70 parameter pairs in Theorem 4.1(2c) ($u \in \{23, 27, 39, 47\}$; the 14 pairs at $u = 7$ remain open), and
+- **56** of the 70 parameter pairs in Theorem 4.1(2c) ($u \in \{23, 27, 39, 47\}$; the 14 pairs at $u = 7$ are constructed in [seven/](seven/) below), and
 - all **1,842** parameter pairs in Theorem 4.1(2d) ($u \in \{23, 27\}$), including the 620 pairs already covered in [COROLLARY.md](COROLLARY.md) above and all **1,278** remaining pairs of (2c, 2d), which follow purely from the four size-6 schedules alone.
 
-Across those 1,898 covered pairs in (2c, 2d), 620 overlap [COROLLARY.md](COROLLARY.md), 252 additional multiples of 30 also follow by weighting Forbes (2023) Theorem 1.2 5-GDDs by three (376 multiples of 30 in total), and 4 more ($30^{27}, 30^{39}, 30^{47}, 150^{27}$) follow by weighting 5-GDDs in [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five) by three, leaving **1,022** listed pairs outside all three routes. The folder also includes alternative supporting seeds for $18^{23}$ and $18^{27}$ so its inflation proof is self-contained, plus independent Python verifiers ([groups-of-six/verify_independent.py](groups-of-six/verify_independent.py) and [groups-of-six/verify_inflation_independent.py](groups-of-six/verify_inflation_independent.py)). See [groups-of-six/README.md](groups-of-six/README.md) for full tables, checksums, reproduction commands, scope, limits and credit; $u = 7$ remains unresolved and $6^{35}$ follows from Forbes's $2^{35}$ 5-GDD.
+Across those 1,898 covered pairs in (2c, 2d), 620 overlap [COROLLARY.md](COROLLARY.md), 252 additional multiples of 30 also follow by weighting Forbes (2023) Theorem 1.2 5-GDDs by three (376 multiples of 30 in total), and 4 more ($30^{27}, 30^{39}, 30^{47}, 150^{27}$) follow by weighting 5-GDDs in [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five) by three, leaving **1,022** listed pairs outside all three routes. The folder also includes alternative supporting seeds for $18^{23}$ and $18^{27}$ so its inflation proof is self-contained, plus independent Python verifiers ([groups-of-six/verify_independent.py](groups-of-six/verify_independent.py) and [groups-of-six/verify_inflation_independent.py](groups-of-six/verify_inflation_independent.py)). See [groups-of-six/README.md](groups-of-six/README.md) for full tables, checksums, reproduction commands, scope, limits and credit; $6^{35}$ follows from Forbes's $2^{35}$ 5-GDD and $6^7$ remains unresolved.
+
+## Seven teams ($(6q)^7$, all 14 sizes in Theorem 4.1(2c) at $u = 7$)
+
+The folder [seven/](seven/) proves that an index-one uniform 4-frame of type **$(6q)^7$** exists for every integer $q > 1$ with $\gcd(q, 6) = 1$, using a single 18-block recipe and two layouts ([seven/recipe.txt](seven/recipe.txt)). In particular this constructs all **14** parameter pairs of Theorem 4.1(2c) at $u = 7$:
+
+- **11 prime-multiple sizes** not reachable by weight-three 5-GDDs: $h \in \{66, 78, 114, 174, 222, 246, 258, 282, 318, 354, 534\}$ ($q \in \{11, 13, 19, 29, 37, 41, 43, 47, 53, 59, 89\}$), and
+- **3 overlapping sizes** ($30^7, 150^7, 330^7$) that also follow by weighting 5-GDDs by three ($50^7$ and $110^7$ from Wei and Ge 2014 / Forbes 2022–2023; $10^7$ from [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five)).
+
+Values of $(6q)^7$ outside the 14-element list were already established in prior literature summarized by Stinson (2023) Theorem 4.1, and $6^7$ ($q = 1$) remains unresolved. Run `python -B check.py` and `python -B verify_independent.py` in `seven/` to check the finite identities, printed slope table, negative tests and all 14 full schedules (up to $534^7$ with 5,988,276 cross pairs) from the raw definition. See [seven/README.md](seven/README.md) for the proof, overlap audit, checksums, limits and credit.
 
 ## Check it yourself
 
