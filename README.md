@@ -6,6 +6,8 @@ In the language of design theory these are index-one uniform 4-frames (frames wi
 
 Christopher Nelson · Multitude Observatory - Multipass AI LLC · [ORCID 0009-0008-1359-2574](https://orcid.org/0009-0008-1359-2574)
 
+**Seven teams of six.** The [complete schedule for $6^7$](six-by-seven/) gives the case $h=6$, $u=7$ of Theorem 4.1(2a). It includes all 14 rounds, a 12-block recipe, an independent Python checker and a Lean proof.
+
 ## Where these three types stand in the literature
 
 D. R. Stinson, [*In the Frame*](https://bica.the-ica.org/Volumes/98/Reprints/BICA2022-38-Reprint.pdf#page=23), Bulletin of the ICA **98** (2023), Theorem 4.1 on page 81 (also [arXiv:2210.00517](https://arxiv.org/abs/2210.00517)), summarizes what is known: a 4-frame of type $h^u$ exists if and only if $u \ge 5$, $h \equiv 0 \pmod 3$ and $h(u-1) \equiv 0 \pmod 4$, except possibly for a list of types. That list includes
@@ -40,7 +42,7 @@ The folder [groups-of-six/](groups-of-six/) adds four index-one uniform 4-frames
 - **56** of the 70 parameter pairs in Theorem 4.1(2c) ($u \in \{23, 27, 39, 47\}$; the 14 pairs at $u = 7$ are constructed in [seven/](seven/) below), and
 - all **1,842** parameter pairs in Theorem 4.1(2d) ($u \in \{23, 27\}$), including the 620 pairs already covered in [COROLLARY.md](COROLLARY.md) above and all **1,278** remaining pairs of (2c, 2d), which follow purely from the four size-6 schedules alone.
 
-Across those 1,898 covered pairs in (2c, 2d), 620 overlap [COROLLARY.md](COROLLARY.md), 252 additional multiples of 30 also follow by weighting Forbes (2023) Theorem 1.2 5-GDDs by three (376 multiples of 30 in total), and 4 more ($30^{27}, 30^{39}, 30^{47}, 150^{27}$) follow by weighting 5-GDDs in [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five) by three, leaving **1,022** listed pairs outside all three routes. The folder also includes alternative supporting seeds for $18^{23}$ and $18^{27}$ so its inflation proof is self-contained, plus independent Python verifiers ([groups-of-six/verify_independent.py](groups-of-six/verify_independent.py) and [groups-of-six/verify_inflation_independent.py](groups-of-six/verify_inflation_independent.py)). See [groups-of-six/README.md](groups-of-six/README.md) for full tables, checksums, reproduction commands, scope, limits and credit; $6^{35}$ follows from Forbes's $2^{35}$ 5-GDD and $6^7$ remains unresolved.
+Across those 1,898 covered pairs in (2c, 2d), 620 overlap [COROLLARY.md](COROLLARY.md), 252 additional multiples of 30 also follow by weighting Forbes (2023) Theorem 1.2 5-GDDs by three (376 multiples of 30 in total), and 4 more ($30^{27}, 30^{39}, 30^{47}, 150^{27}$) follow by weighting 5-GDDs in [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five) by three, leaving **1,022** listed pairs outside all three routes. The folder also includes alternative supporting seeds for $18^{23}$ and $18^{27}$ so its inflation proof is self-contained, plus independent Python verifiers ([groups-of-six/verify_independent.py](groups-of-six/verify_independent.py) and [groups-of-six/verify_inflation_independent.py](groups-of-six/verify_inflation_independent.py)). See [groups-of-six/README.md](groups-of-six/README.md) for full tables, checksums, reproduction commands, scope, limits and credit. The type $6^{35}$ follows from Forbes's $2^{35}$ 5-GDD. See [six-by-seven/](six-by-seven/) for $6^7$.
 
 ## Seven teams ($(6q)^7$, all 14 sizes in Theorem 4.1(2c) at $u = 7$)
 
@@ -49,7 +51,7 @@ The folder [seven/](seven/) proves that an index-one uniform 4-frame of type **$
 - **11 prime-multiple sizes** not reachable by weight-three 5-GDDs: $h \in \{66, 78, 114, 174, 222, 246, 258, 282, 318, 354, 534\}$ ($q \in \{11, 13, 19, 29, 37, 41, 43, 47, 53, 59, 89\}$), and
 - **3 overlapping sizes** ($30^7, 150^7, 330^7$) that also follow by weighting 5-GDDs by three ($50^7$ and $110^7$ from Wei and Ge 2014 / Forbes 2022–2023; $10^7$ from [cbnnexus/gdd-block-size-five](https://github.com/cbnnexus/gdd-block-size-five)).
 
-Values of $(6q)^7$ outside the 14-element list were already established in prior literature summarized by Stinson (2023) Theorem 4.1, and $6^7$ ($q = 1$) remains unresolved. Run `python -B check.py` and `python -B verify_independent.py` in `seven/` to check the finite identities, printed slope table, negative tests and all 14 full schedules (up to $534^7$ with 5,988,276 cross pairs) from the raw definition. See [seven/README.md](seven/README.md) for the proof, overlap audit, checksums, limits and credit.
+Values of $(6q)^7$ outside the 14-element list were already established in prior literature summarized by Stinson (2023) Theorem 4.1 for $q>1$ coprime to six. The [separate schedule for $6^7$](six-by-seven/) supplies $q=1$. Run `python -B check.py` and `python -B verify_independent.py` in `seven/` to check the finite identities, printed slope table, negative tests and all 14 full schedules (up to $534^7$ with 5,988,276 cross pairs) from the raw definition. See [seven/README.md](seven/README.md) for the proof, overlap audit, checksums, limits and credit.
 
 ## Check it yourself
 
